@@ -50,20 +50,6 @@
     </ul>
   </section>
 
-  <section id="mono" class="mono container" aria-labelledby="mono-h">
-    <h2 id="mono-h" data-i18n="mono.h">Monolith to microservices, step by step</h2>
-    <p class="lead" data-i18n="mono.p">Coderz, 2024 to 2026. One codebase served many projects, so every change touched all of them.</p>
-    <ul class="how__list" role="list">
-      <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="m1.h">Map the business first</h3><p data-i18n="m1">I split the monolith by business area, using DDD bounded contexts. Each area became a candidate service.</p></li>
-      <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="m2.h">Auth comes out first</h3><p data-i18n="m2">Every service needs sessions and permissions, so they moved into one shared .NET library before anything else.</p></li>
-      <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="m3.h">One area at a time</h3><p data-i18n="m3">New services ran beside the monolith. Traffic moved over one area at a time, and the old code was deleted after.</p></li>
-      <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="m4.h">The right channel for each call</h3><p data-i18n="m4">gRPC when a service needs an answer now. Kafka for events other services react to. RabbitMQ for background work.</p></li>
-      <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="m5.h">Each service owns its data</h3><p data-i18n="m5">No shared tables. Services publish events, and the others keep the copy they need.</p></li>
-      <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="m6.h">Same setup everywhere</h3><p data-i18n="m6">Docker for every service, .NET Aspire to run it all locally, a CI/CD pipeline each, and Grafana, Prometheus and Loki for monitoring.</p></li>
-    </ul>
-    <p class="mono__end"><span class="mono__big num" data-i18n="case.3n">40% smaller</span> <span data-i18n="mono.end">codebase, and each service ships without redeploying the rest.</span></p>
-  </section>
-
   <section class="kit" aria-labelledby="kit-h">
     <div class="container">
       <h2 id="kit-h" data-i18n="t.kit">The stack</h2>

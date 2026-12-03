@@ -158,19 +158,23 @@
         </div>
         <div class="elev__col reveal">
           <h3 data-i18n="case.2h">What I built</h3>
-          <p data-i18n="case.2">Split by business area, one service at a time. gRPC, Kafka and RabbitMQ between them, one shared auth library, Docker and .NET Aspire.</p>
+          <p data-i18n="case.2">Services split by business area and talking over gRPC, Kafka and RabbitMQ, with one shared auth library, Docker and .NET Aspire.</p>
         </div>
         <div class="elev__col reveal">
           <h3 data-i18n="case.3h">After</h3>
           <p class="big num" data-i18n="case.3n">40% smaller</p>
-          <p data-i18n="case.3">codebase after the refactor. Services ship on their own.</p>
+          <p data-i18n="case.3">codebase after the refactor, and each service ships on its own.</p>
         </div>
       </div>
-      <p class="case__more"><a class="btn btn--ghost" href="tech.html#mono" data-i18n="case.more">How I did it</a></p>
-      <div hidden>
-        <div>
-        </div>
-      </div>
+      <h3 class="case__sub" data-i18n="case.how">How I did it</h3>
+      <ul class="how__list case__steps" role="list">
+        <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="m1.h">Map the business first</h3><p data-i18n="m1">I split the monolith by business area, using DDD bounded contexts. Each area became a candidate service.</p></li>
+        <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="m2.h">Auth comes out first</h3><p data-i18n="m2">Every service needs sessions and permissions, so they moved into one shared .NET library before anything else.</p></li>
+        <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="m3.h">One area at a time</h3><p data-i18n="m3">New services ran beside the monolith. Traffic moved over one area at a time, and the old code was deleted after.</p></li>
+        <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="m4.h">The right channel for each call</h3><p data-i18n="m4">gRPC when a service needs an answer now. Kafka for events other services react to. RabbitMQ for background work.</p></li>
+        <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="m5.h">Each service owns its data</h3><p data-i18n="m5">No shared tables. Services publish events, and the others keep the copy they need.</p></li>
+        <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="m6.h">Same setup everywhere</h3><p data-i18n="m6">Docker for every service, .NET Aspire to run it all locally, a CI/CD pipeline each, and Grafana, Prometheus and Loki for monitoring.</p></li>
+      </ul>
     </div>
   </section>
 
