@@ -243,3 +243,17 @@ a:hover { text-decoration-thickness: 2px; }
     --shadow-deep: 0 24px 48px -24px oklch(30% 0.08 258 / 0.25); --shadow-lift: 0 -24px 48px -32px oklch(30% 0.08 258 / 0.3);
   }
 }
+
+/* cards with a tint line on top: on hover the line runs down both sides and closes into a full border */
+.proj, .teaser__grid li, .built__list li, .kit__group { position: relative; }
+.kit__group { padding-inline: var(--space-lg); padding-bottom: var(--space-lg); }
+.proj::after, .teaser__grid li::after, .built__list li::after, .kit__group::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border: 2px solid var(--tint);
+  clip-path: inset(0 0 calc(100% - 3px) 0); opacity: 0;
+  transition: clip-path var(--dur-long) var(--ease-out), opacity var(--dur-short) var(--ease-out);
+}
+@media (hover: hover) {
+  .proj:hover::after, .teaser__grid li:hover::after, .built__list li:hover::after, .kit__group:hover::after,
+  .proj:focus-within::after, .teaser__grid li:focus-within::after, .built__list li:focus-within::after { clip-path: inset(0); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .proj::after, .teaser__grid li::after, .built__list li::after, .kit__group::after { transition: none; } }
