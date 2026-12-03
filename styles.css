@@ -260,7 +260,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* cards with a tint line on top: on hover the line runs down both sides and closes into a full border */
-.proj, .teaser__grid li, .done__tiles li, .kit__group { position: relative; }
+.teaser__grid li, .done__tiles li, .kit__group { position: relative; }
 .kit__group { padding-inline: var(--space-lg); padding-bottom: var(--space-lg); }
 .proj::after, .teaser__grid li::after, .done__tiles li::after, .kit__group::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; border: 2px solid var(--tint);
