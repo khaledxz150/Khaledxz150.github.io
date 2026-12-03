@@ -9,11 +9,11 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: #0F172A; --color-paper-2: #131C31; --color-paper-3: #1B2336;
-  --color-ink: #F8FAFC; --color-ink-2: #CBD5E1; --color-muted: #94A3B8;
-  --color-rule: #64748B; --color-rule-2: #334155;
-  --color-grid: rgb(148 163 184 / 0.06); --color-grid-2: rgb(148 163 184 / 0.14);
-  --color-accent: #F8FAFC; --color-accent-ink: #0F172A; --color-focus: #38BDF8;
+  --color-paper: oklch(20.5% 0.018 50); --color-paper-2: oklch(23.5% 0.02 50); --color-paper-3: oklch(27% 0.022 52);
+  --color-ink: oklch(95.5% 0.016 82); --color-ink-2: oklch(87% 0.02 76); --color-muted: oklch(74% 0.025 70);
+  --color-rule: oklch(66% 0.03 65); --color-rule-2: oklch(37% 0.025 55);
+  --color-grid: oklch(90% 0.02 75 / 0.06); --color-grid-2: oklch(90% 0.02 75 / 0.14);
+  --color-accent: oklch(95.5% 0.016 82); --color-accent-ink: oklch(20.5% 0.018 50); --color-focus: oklch(72% 0.14 30);
   --font-display: "Chakra Petch", ui-sans-serif, sans-serif; --font-body: "IBM Plex Sans", ui-sans-serif, sans-serif;
   --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
   --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-heavy: 2px; --shadow-card: none;
