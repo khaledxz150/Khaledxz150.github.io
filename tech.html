@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261203d">
+<link rel="stylesheet" href="styles.css?v=20261203e">
 </head>
 <body>
 <a class="skip" href="#built" data-i18n="skip2">Skip to what I built</a>
@@ -35,20 +35,30 @@
 
   <section id="built" class="built container" aria-labelledby="built-h">
     <h2 id="built-h" data-i18n="t.built">What I’ve done</h2>
-    <ul class="built__list" role="list">
-      <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="b7.h">Leading the team</h3><p data-i18n="b7">Five developers at <a href="https://parcelat.com/" target="_blank" rel="noopener">Parcelat</a>. I plan sprints, split the work and unblock people.</p></li>
-      <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="b8.h">One-on-ones that help people grow</h3><p data-i18n="b8">Regular one-on-ones to set goals, give honest feedback and clear blockers.</p></li>
-      <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="b9.h">Architecture and long-term planning</h3><p data-i18n="b9">The architecture calls, plus a plan for what to refactor, upgrade or retire.</p></li>
-      <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="b10.h">Performance and scale</h3><p data-i18n="b10">Faster stored procedures, EF Core queries and code, plus database sharding so the data can keep growing.</p></li>
-      <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="b11.h">Security and PDPL</h3><p data-i18n="b11">Secure coding practices, encryption of sensitive data, and compliance with Saudi PDPL.</p></li>
-      <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="b12.h">Drag-and-drop reports</h3><p data-i18n="b12">Dynamic reports that users build themselves by drag and drop, at <a href="https://parcelat.com/" target="_blank" rel="noopener">Parcelat</a> and <a href="https://kayanhr.com/" target="_blank" rel="noopener">KayanHR</a>.</p></li>
-      <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="b1.h">Monolith to microservices</h3><p data-i18n="b1">Kafka, RabbitMQ and gRPC services on Docker.</p></li>
-      <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="b2.h">One auth library for every project</h3><p data-i18n="b2">Sessions, auth and permissions, shared across projects.</p></li>
-      <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="b3.h">Lockers wired to the backend</h3><p data-i18n="b3">WPF apps wired to hardware and ASP.NET APIs.</p></li>
-      <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="b4.h">Systems that message each other</h3><p data-i18n="b4">AWS SQS for <a href="https://acidlibya.org/" target="_blank" rel="noopener">Barq</a>, SignalR for real-time updates.</p></li>
-      <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="b5.h">Integrations</h3><p data-i18n="b5">Government services, Microsoft Teams and Dynamics 365, payment gateway, SMS, Arkan and Slack.</p></li>
-      <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="b6.h">One API contract</h3><p data-i18n="b6">Standard responses so other teams integrate faster.</p></li>
-    </ul>
+    <div class="done">
+      <div class="done__lead">
+        <h3 class="done__label" data-i18n="done.lead">Leading people</h3>
+        <ul role="list">
+          <li class="reveal" style="--tint: var(--c-gold)"><h4 data-i18n="b7.h">Leading the team</h4><p data-i18n="b7">Five developers at <a href="https://parcelat.com/" target="_blank" rel="noopener">Parcelat</a>. I plan sprints, split the work and unblock people.</p></li>
+          <li class="reveal" style="--tint: var(--c-cyan)"><h4 data-i18n="b8.h">One-on-ones that help people grow</h4><p data-i18n="b8">Regular one-on-ones to set goals, give honest feedback and clear blockers.</p></li>
+          <li class="reveal" style="--tint: var(--c-violet)"><h4 data-i18n="b9.h">Architecture and long-term planning</h4><p data-i18n="b9">The architecture calls, plus a plan for what to refactor, upgrade or retire.</p></li>
+        </ul>
+      </div>
+      <div class="done__build">
+        <h3 class="done__label" data-i18n="done.build">Building systems</h3>
+        <ul class="done__tiles" role="list">
+          <li class="reveal" style="--tint: var(--c-green)"><h4 data-i18n="b10.h">Performance and scale</h4><p data-i18n="b10">Faster stored procedures, EF Core queries and code, plus database sharding so the data can keep growing.</p></li>
+          <li class="reveal" style="--tint: var(--c-orange)"><h4 data-i18n="b11.h">Security and PDPL</h4><p data-i18n="b11">Secure coding practices, encryption of sensitive data, and compliance with Saudi PDPL.</p></li>
+          <li class="reveal" style="--tint: var(--c-teal)"><h4 data-i18n="b12.h">Drag-and-drop reports</h4><p data-i18n="b12">Dynamic reports that users build themselves by drag and drop, at <a href="https://parcelat.com/" target="_blank" rel="noopener">Parcelat</a> and <a href="https://kayanhr.com/" target="_blank" rel="noopener">KayanHR</a>.</p></li>
+          <li class="reveal" style="--tint: var(--c-gold)"><h4 data-i18n="b1.h">Monolith to microservices</h4><p data-i18n="b1">Kafka, RabbitMQ and gRPC services on Docker.</p></li>
+          <li class="reveal" style="--tint: var(--c-cyan)"><h4 data-i18n="b2.h">One auth library for every project</h4><p data-i18n="b2">Sessions, auth and permissions, shared across projects.</p></li>
+          <li class="reveal" style="--tint: var(--c-green)"><h4 data-i18n="b3.h">Lockers wired to the backend</h4><p data-i18n="b3">WPF apps wired to hardware and ASP.NET APIs.</p></li>
+          <li class="reveal" style="--tint: var(--c-orange)"><h4 data-i18n="b4.h">Systems that message each other</h4><p data-i18n="b4">AWS SQS for <a href="https://acidlibya.org/" target="_blank" rel="noopener">Barq</a>, SignalR for real-time updates.</p></li>
+          <li class="reveal" style="--tint: var(--c-teal)"><h4 data-i18n="b5.h">Integrations</h4><p data-i18n="b5">Government services, Microsoft Teams and Dynamics 365, payment gateway, SMS, Arkan and Slack.</p></li>
+          <li class="reveal" style="--tint: var(--c-violet)"><h4 data-i18n="b6.h">One API contract</h4><p data-i18n="b6">Standard responses so other teams integrate faster.</p></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <section class="kit" aria-labelledby="kit-h">
@@ -87,6 +97,6 @@
   </ul>
 </footer>
 
-<script src="i18n.js?v=20261203d"></script>
+<script src="i18n.js?v=20261203e"></script>
 </body>
 </html>
