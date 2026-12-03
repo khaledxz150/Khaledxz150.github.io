@@ -55,7 +55,6 @@
     <div class="stack">
       <article class="proj" style="--tint: var(--c-gold)">
         <div class="proj__text">
-          <span class="num proj__no">01</span>
           <h3><a href="https://acidlibya.org/" rel="noopener" data-i18n="p1.t">Barq, Libyan Customs</a></h3>
           <p data-i18n="p1.d">Customs single window for Libya.</p>
           <dl class="meta">
@@ -69,7 +68,6 @@
 
       <article class="proj" style="--tint: var(--c-cyan)">
         <div class="proj__text">
-          <span class="num proj__no">02</span>
           <h3><a href="https://www.mwafq.com/en" rel="noopener" data-i18n="p6.t">Mwafq health services</a></h3>
           <p data-i18n="p6.d">Medical test booking, Saudi Arabia. I built the site.</p>
           <dl class="meta">
@@ -83,7 +81,6 @@
 
       <article class="proj" style="--tint: var(--c-green)">
         <div class="proj__text">
-          <span class="num proj__no">03</span>
           <h3><a href="https://parcelat.com/" rel="noopener" data-i18n="p2.t">Parcelat smart lockers</a></h3>
           <p data-i18n="p2.d">24/7 parcel lockers across Saudi Arabia.</p>
           <dl class="meta">
@@ -97,7 +94,6 @@
 
       <article class="proj" style="--tint: var(--c-teal)">
         <div class="proj__text">
-          <span class="num proj__no">04</span>
           <h3><a href="https://momah.gov.sa/en" rel="noopener" data-i18n="p3.t">MOMRA, Saudi Arabia</a></h3>
           <p data-i18n="p3.d">Ministry of Municipalities and Housing.</p>
           <dl class="meta">
@@ -111,7 +107,6 @@
 
       <article class="proj" style="--tint: var(--c-orange)">
         <div class="proj__text">
-          <span class="num proj__no">05</span>
           <h3><a href="https://clicktime.com.au/" rel="noopener" data-i18n="p4.t">ClickTime workforce</a></h3>
           <p data-i18n="p4.d">Rostering and payroll, Australia.</p>
           <dl class="meta">
@@ -125,7 +120,6 @@
 
       <article class="proj" style="--tint: var(--c-violet)">
         <div class="proj__text">
-          <span class="num proj__no">06</span>
           <h3><a href="https://kayanhr.com/" rel="noopener" data-i18n="p5.t">KayanHR</a></h3>
           <p data-i18n="p5.d">HR platform with Slack and Teams links.</p>
           <dl class="meta">
@@ -164,12 +158,17 @@
         </div>
         <div class="elev__col reveal">
           <h3 data-i18n="case.2h">What I built</h3>
-          <p data-i18n="case.2">Kafka, RabbitMQ and gRPC services. One shared .NET auth library. Docker and .NET Aspire.</p>
+          <p data-i18n="case.2">Split by business area, one service at a time. gRPC, Kafka and RabbitMQ between them, one shared auth library, Docker and .NET Aspire.</p>
         </div>
         <div class="elev__col reveal">
           <h3 data-i18n="case.3h">After</h3>
           <p class="big num" data-i18n="case.3n">40% smaller</p>
-          <p data-i18n="case.3">codebase after the refactor.</p>
+          <p data-i18n="case.3">codebase after the refactor. Services ship on their own.</p>
+        </div>
+      </div>
+      <p class="case__more"><a class="btn btn--ghost" href="tech.html#mono" data-i18n="case.more">How I did it</a></p>
+      <div hidden>
+        <div>
         </div>
       </div>
     </div>
@@ -178,12 +177,12 @@
   <section class="how container" aria-labelledby="how-h">
     <h2 id="how-h" data-i18n="how.h">How I work</h2>
     <ul class="how__list" role="list">
-      <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="how.1h">I ask why first</h3><p data-i18n="how.1">What is it for? I suggest the cheaper option.</p></li>
-      <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="how.2h">You never chase me</h3><p data-i18n="how.2">A written update every day: done, next, risks.</p></li>
-      <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="how.4h">Estimates I keep</h3><p data-i18n="how.4">Realistic dates. Changes come from me first.</p></li>
-      <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="how.3h">I lead by reviewing</h3><p data-i18n="how.3">Reviews, pairing, mentoring. Five developers at Parcelat.</p></li>
-      <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="how.5h">Standards over heroics</h3><p data-i18n="how.5">Clean architecture and one code standard.</p></li>
-      <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="how.6h">Sprints run in the open</h3><p data-i18n="how.6">Scrum or Kanban in Jira, Azure DevOps or Trello.</p></li>
+      <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="how.1h">I ask what it’s for</h3><p data-i18n="how.1">Before I write any code, I want to know the business goal. Often there’s a simpler way to get there, and I’ll say so.</p></li>
+      <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="how.2h">You won’t need to chase me</h3><p data-i18n="how.2">You get a short update from me every day: what’s done, what’s next, and anything that could slow us down.</p></li>
+      <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="how.4h">Dates I can stand behind</h3><p data-i18n="how.4">My estimates are realistic. If something changes, you hear it from me before you have to ask.</p></li>
+      <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="how.3h">I lead from the code</h3><p data-i18n="how.3">I lead five developers at Parcelat. I review their code, pair with them when they’re stuck, and help them grow.</p></li>
+      <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="how.5h">One standard for the whole team</h3><p data-i18n="how.5">Clean architecture and the same code standard everywhere, so anyone on the team can pick up anyone’s work.</p></li>
+      <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="how.6h">Sprints everyone can see</h3><p data-i18n="how.6">I run Scrum or Kanban in Jira, Azure DevOps or Trello, so you always know where things stand.</p></li>
     </ul>
   </section>
 

@@ -136,7 +136,6 @@ a:hover { text-decoration-thickness: 2px; }
 @supports (animation-timeline: view()) { .proj { animation: settle linear both; animation-timeline: view(); animation-range: exit-crossing 0% exit-crossing 100%; } }
 @keyframes settle { to { transform: scale(0.94); filter: brightness(0.7); } }
 .proj__text { display: flex; flex-direction: column; gap: var(--space-md); min-width: 0; }
-.proj__no { color: var(--tint); font-size: var(--text-lg); }
 .proj h3 { font-size: var(--text-section); line-height: 1.05; text-transform: none; }
 .proj h3 a { text-decoration: none; }
 .proj h3 a:hover { text-decoration: underline; text-decoration-color: var(--tint); }
@@ -163,11 +162,12 @@ a:hover { text-decoration-thickness: 2px; }
 @keyframes rise { from { opacity: 0.2; transform: translateY(32px); } }
 @media (prefers-reduced-motion: reduce) { .progress, .proj, .reveal { animation: none !important; } }
 
-/* how I work: six rules in a 3 by 2 grid, each with its tint line */
-.how__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl); }
-.how__list li, .how__list li:first-child { display: flex; flex-direction: column; gap: var(--space-sm); padding-block: var(--space-lg) 0; border-top: 3px solid var(--tint); }
+/* how I work and the migration steps: one rule per row, heading left, sentence right, tint line on top; full sentences need the air */
+.how__list li, .how__list li:first-child { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-xl); padding-block: var(--space-2xl) var(--space-3xl); border-top: 3px solid var(--tint); }
+.how__list h3 { color: var(--tint); font-size: var(--text-title); }
+.how__list li p { font-size: var(--text-lg); line-height: 1.6; max-width: 46ch; color: var(--color-ink); }
 .how .quote { max-width: 60rem; }
-@media (max-width: 60rem) { .how__list { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 60rem) { .how__list li, .how__list li:first-child { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); padding-block: var(--space-lg) var(--space-xl); } }
 
 /* home: the link through to the tech page */
 .teaser { padding-block: var(--section-gap-s); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: center; }
@@ -184,9 +184,13 @@ a:hover { text-decoration-thickness: 2px; }
 .thero h1 { font-size: var(--text-display); }
 .built { padding-block: var(--section-gap-s) var(--section-gap-l); }
 .built h2 { margin-bottom: var(--space-2xl); }
-.built__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3xl) var(--space-xl); }
-.built__list li { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-lg); background: color-mix(in oklab, var(--tint) 10%, var(--color-paper)); border: var(--rule-hair) solid color-mix(in oklab, var(--tint) 45%, transparent); border-top: 4px solid var(--tint); }
-.built__list p { color: var(--color-ink-2); }
+.built__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4xl) var(--space-xl); }
+.built__list li { display: flex; flex-direction: column; gap: var(--space-md); padding: var(--space-2xl) var(--space-xl); background: color-mix(in oklab, var(--tint) 10%, var(--color-paper)); border: var(--rule-hair) solid color-mix(in oklab, var(--tint) 45%, transparent); border-top: 4px solid var(--tint); }
+.built__list p { color: var(--color-ink-2); font-size: var(--text-lg); line-height: 1.6; }
+.case__more { margin-top: var(--space-xl); }
+.mono { padding-block: var(--section-gap-s) var(--section-gap-l); display: flex; flex-direction: column; gap: var(--space-2xl); }
+.mono__end { margin-top: var(--space-lg); color: var(--color-ink-2); }
+.mono__big { font-family: var(--font-display); font-weight: 600; font-size: var(--text-2xl); color: var(--color-ink); }
 .kit { background: var(--color-paper-3); padding-block: var(--section-gap-s); }
 .kit h2 { margin-bottom: var(--space-2xl); }
 .kit__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3xl) var(--space-xl); }
