@@ -15,9 +15,9 @@
 :root {
   --font-arabic: "IBM Plex Sans Arabic", "IBM Plex Sans", ui-sans-serif, sans-serif;
   --bar-h: 64px;
-  --c-gold: oklch(83% 0.11 80); --c-cyan: oklch(80% 0.085 235); --c-green: oklch(81% 0.085 165); --c-teal: oklch(80% 0.08 198); --c-orange: oklch(80% 0.085 45); --c-violet: oklch(79% 0.085 285);
+  --c-gold: #38BDF8; --c-cyan: #38BDF8; --c-green: #38BDF8; --c-teal: #38BDF8; --c-orange: #38BDF8; --c-violet: #38BDF8;
   --color-signal: var(--c-gold);
-  --shadow-deep: 0 24px 48px -24px oklch(15% 0.08 258 / 0.8); --shadow-lift: 0 -24px 48px -32px oklch(12% 0.08 258 / 0.9);
+  --shadow-deep: none; --shadow-lift: none;
 }
 :root:lang(ar) { --font-display: var(--font-arabic); --font-body: var(--font-arabic); --tracking-display: 0; }
 
@@ -114,7 +114,7 @@ a:hover { text-decoration-thickness: 2px; }
 .places { list-style: none; margin: var(--space-sm) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .places li { font-size: var(--text-sm); font-weight: 500; padding: var(--space-2xs) var(--space-sm); border: var(--rule-hair) solid var(--tint); color: var(--tint); }
 .hero__deck { position: relative; aspect-ratio: 16 / 12; min-width: 0; }
-.deck { position: absolute; width: 82%; height: auto; box-shadow: var(--shadow-deep); }
+.deck { position: absolute; width: 82%; height: auto; border: var(--rule-hair) solid var(--color-rule); }
 .deck--1 { inset-inline-start: 0; top: 0; transform: rotate(-4deg); }
 .deck--2 { inset-inline-end: 0; top: 18%; transform: rotate(3deg); }
 .deck--3 { inset-inline-start: 9%; top: 40%; transform: rotate(-1deg); }
@@ -226,7 +226,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* how I did it: a horizontal path you scroll sideways, one dot per move, joined by a line */
 .path { list-style: none; margin: 0; padding: 0 0 var(--space-lg); display: flex; gap: var(--space-xl); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0; overscroll-behavior-x: contain; scrollbar-color: var(--color-rule-2) transparent; }
 .path li { position: relative; flex: 0 0 min(380px, 82%); scroll-snap-align: start; padding-top: var(--space-2xl); display: flex; flex-direction: column; gap: var(--space-sm); }
-.path li::before { content: ""; position: absolute; inset-inline-start: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--color-paper-2); border: 4px solid var(--tint); z-index: 1; }
+.path li::before { content: ""; position: absolute; inset-inline-start: 0; top: 0; width: 24px; height: 24px; border-radius: 0; background: var(--color-paper-2); border: 4px solid var(--tint); z-index: 1; }
 .path li:not(:last-child)::after { content: ""; position: absolute; top: 11px; inset-inline-start: 24px; inset-inline-end: calc(-1 * var(--space-xl)); height: 2px; background: var(--color-rule-2); }
 .path h3 { color: var(--tint); font-size: var(--text-title); }
 .path p { font-size: var(--text-lg); line-height: 1.6; }
@@ -242,19 +242,20 @@ a:hover { text-decoration-thickness: 2px; }
 /* arrows that point "out" follow the reading direction */
 :dir(rtl) .proj__visit [aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
 
-/* palette: one family. Every accent shares the same lightness and a soft chroma, so no colour shouts over another; amber is the one warm signal, peach its quiet partner, the rest sit in the blues and greens of the blueprint */
+/* flat and boxy by request: no shadows, gradients, blur or rounding anywhere */
+/* palette (UI/UX Pro Max, portfolio and trust/authority sets): slate navy neutrals with one sky-blue accent; every tint token points at that one accent */
 /* light appearance: the same blueprint printed on paper, for people who browse in light mode */
 :root { color-scheme: dark; }
 @media (prefers-color-scheme: light) {
   :root {
     color-scheme: light;
-    --color-paper: oklch(97.5% 0.01 240); --color-paper-2: oklch(94.5% 0.018 242); --color-paper-3: oklch(91.5% 0.026 244);
-    --color-ink: oklch(25% 0.09 258); --color-ink-2: oklch(34% 0.08 257); --color-muted: oklch(44% 0.06 256);
-    --color-rule: oklch(30% 0.09 258 / 0.8); --color-rule-2: oklch(30% 0.09 258 / 0.22);
-    --color-grid: oklch(35% 0.1 256 / 0.07); --color-grid-2: oklch(35% 0.1 256 / 0.16);
-    --color-accent: oklch(30% 0.1 257); --color-accent-ink: oklch(98% 0.008 240); --color-focus: oklch(30% 0.1 257);
-    --c-gold: oklch(47% 0.1 75); --c-cyan: oklch(45% 0.09 240); --c-green: oklch(45% 0.08 165); --c-teal: oklch(45% 0.075 200); --c-orange: oklch(47% 0.1 42); --c-violet: oklch(45% 0.1 285);
-    --shadow-deep: 0 24px 48px -24px oklch(30% 0.08 258 / 0.25); --shadow-lift: 0 -24px 48px -32px oklch(30% 0.08 258 / 0.3);
+    --color-paper: #F8FAFC; --color-paper-2: #F1F5F9; --color-paper-3: #E8ECF1;
+    --color-ink: #0F172A; --color-ink-2: #334155; --color-muted: #475569;
+    --color-rule: #94A3B8; --color-rule-2: #E2E8F0;
+    --color-grid: rgb(15 23 42 / 0.05); --color-grid-2: rgb(15 23 42 / 0.1);
+    --color-accent: #0F172A; --color-accent-ink: #FFFFFF; --color-focus: #075985;
+    --c-gold: #075985; --c-cyan: #075985; --c-green: #075985; --c-teal: #075985; --c-orange: #075985; --c-violet: #075985;
+    --shadow-deep: none; --shadow-lift: none;
   }
 }
 
