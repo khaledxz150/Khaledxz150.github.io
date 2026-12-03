@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaled Abulawi, tech</title>
+<meta name="description" content="The architecture, .NET stack, messaging, data and delivery tools Khaled Abulawi works with.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#built" data-i18n="skip2">Skip to what I built</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="bar">
+  <div class="container bar__in">
+    <a class="wordmark" href="index.html" data-i18n="name">Khaled Abulawi</a>
+    <nav aria-label="Main" class="bar__nav">
+      <a href="index.html#work" data-i18n="nav.work">Projects</a>
+      <a href="tech.html" aria-current="page" data-i18n="nav.tech">Tech</a>
+      <button type="button" class="lang" id="lang" lang="ar" aria-label="عرض الصفحة بالعربية">عربي</button>
+      <a class="btn btn--primary btn--small" href="mailto:Khaled.Abulawi@hotmail.com" data-i18n="cta">Email me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="thero container" aria-labelledby="th1">
+    <h1 id="th1" data-i18n="t.h1">Under the hood</h1>
+    <p class="lead" data-i18n="t.lede">Six years of .NET, built around what the business needs and shipped on time.</p>
+  </section>
+
+  <section id="built" class="built container" aria-labelledby="built-h">
+    <h2 id="built-h" data-i18n="t.built">Things I built</h2>
+    <ol class="built__list" role="list">
+      <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="b1.h">Monolith to microservices</h3><p data-i18n="b1">Kafka, RabbitMQ and gRPC services on Docker.</p></li>
+      <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="b2.h">One auth library for every project</h3><p data-i18n="b2">Sessions, auth and permissions, shared across projects.</p></li>
+      <li class="reveal" style="--tint: var(--c-green)"><h3 data-i18n="b3.h">Lockers wired to the backend</h3><p data-i18n="b3">WPF apps wired to hardware and ASP.NET APIs.</p></li>
+      <li class="reveal" style="--tint: var(--c-orange)"><h3 data-i18n="b4.h">Systems that message each other</h3><p data-i18n="b4">AWS SQS for Barq, SignalR for real-time updates.</p></li>
+      <li class="reveal" style="--tint: var(--c-teal)"><h3 data-i18n="b5.h">Integrations</h3><p data-i18n="b5">Payment gateway, SMS, Arkan, Slack, Teams, Dynamics 365.</p></li>
+      <li class="reveal" style="--tint: var(--c-violet)"><h3 data-i18n="b6.h">One API contract</h3><p data-i18n="b6">Standard responses so other teams integrate faster.</p></li>
+    </ol>
+  </section>
+
+  <section class="kit" aria-labelledby="kit-h">
+    <div class="container">
+      <h2 id="kit-h" data-i18n="t.kit">The stack</h2>
+      <div class="kit__grid">
+        <div class="kit__group" style="--tint: var(--c-gold)"><h3 data-i18n="g.back">Backend</h3><ul class="chips" role="list" dir="ltr"><li>C#</li><li>Visual Basic .NET</li><li>ASP.NET Core 7 to 10</li><li>ASP.NET MVC</li><li>Web API</li><li>SOAP</li><li>gRPC</li><li>SignalR</li><li>ABP, ASP.NET Zero</li><li>.NET Aspire</li><li>Hangfire</li></ul></div>
+        <div class="kit__group" style="--tint: var(--c-cyan)"><h3 data-i18n="g.arch">Architecture</h3><ul class="chips" role="list" dir="ltr"><li>Microservices</li><li>Modular monolith</li><li>Event-driven</li><li>DDD</li><li>CQRS</li><li>Clean Architecture</li><li>MediatR</li><li>AutoMapper</li><li>Unit of Work</li><li>Repository</li><li>Multi-tenancy</li></ul></div>
+        <div class="kit__group" style="--tint: var(--c-orange)"><h3 data-i18n="g.msg">Messaging</h3><ul class="chips" role="list" dir="ltr"><li>Kafka</li><li>RabbitMQ</li><li>AWS SQS</li><li>.NET Channels</li></ul></div>
+        <div class="kit__group" style="--tint: var(--c-green)"><h3 data-i18n="g.data">Data</h3><ul class="chips" role="list" dir="ltr"><li>SQL Server, T-SQL</li><li>PostgreSQL</li><li>EF Core</li><li>Dapper</li><li>ADO.NET</li><li>Redis</li></ul></div>
+        <div class="kit__group" style="--tint: var(--c-teal)"><h3 data-i18n="g.desk">Desktop and front end</h3><ul class="chips" role="list" dir="ltr"><li>WPF</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>jQuery</li><li>SCSS</li><li>Bootstrap</li><li>Arabic and English RTL</li></ul></div>
+        <div class="kit__group" style="--tint: var(--c-violet)"><h3 data-i18n="g.ops">DevOps and security</h3><ul class="chips" role="list" dir="ltr"><li>Docker</li><li>CI/CD</li><li>Azure DevOps Pipelines</li><li>Git</li><li>IIS</li><li>Grafana</li><li>Prometheus</li><li>Loki</li><li>OAuth 2.0</li><li>OWASP</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools container" aria-labelledby="tools-h">
+    <h2 id="tools-h" data-i18n="t.tools">How the work gets tracked</h2>
+    <ul class="tools__list" role="list">
+      <li style="--tint: var(--c-cyan)"><span class="tools__name">Jira</span><span data-i18n="tl1">Sprints, boards, backlog grooming</span></li>
+      <li style="--tint: var(--c-violet)"><span class="tools__name">Azure DevOps</span><span data-i18n="tl2">Boards, Repos, Pipelines</span></li>
+      <li style="--tint: var(--c-green)"><span class="tools__name">Trello</span><span data-i18n="tl3">Kanban for small teams and clients</span></li>
+    </ul>
+    <p class="tools__note" data-i18n="tl.note">I also use Claude for code discovery and to keep one code standard across a team.</p>
+  </section>
+</main>
+
+<footer class="foot container" aria-labelledby="foot-h">
+  <h2 id="foot-h" class="foot__line" data-i18n="foot.h">Tell me what you are building.</h2>
+  <p class="lead" data-i18n="foot.p">I reply with how I would approach it. Based in Amman, open to the Gulf and remote.</p>
+  <ul class="foot__links" role="list">
+    <li><a href="mailto:Khaled.Abulawi@hotmail.com">Khaled.Abulawi@hotmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/khaled-abulawi-a2119315b/" rel="noopener" data-i18n="linkedin">LinkedIn</a></li>
+    <li><a href="index.html#work" data-i18n="back">Back to projects</a></li>
+  </ul>
+</footer>
+
+<script src="i18n.js"></script>
+</body>
+</html>
