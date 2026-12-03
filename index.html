@@ -173,7 +173,7 @@
         </div>
       </div>
       <h3 class="case__sub" data-i18n="case.how">How I did it</h3>
-      <div class="path__bar"><p class="path__hint" data-i18n="case.hint">Scroll sideways for every step.</p><div class="path__nav"><button type="button" data-step="-1" aria-label="Previous steps">←</button><button type="button" data-step="1" aria-label="Next steps">→</button></div></div>
+      <div class="path__bar"><p class="path__hint" data-i18n="case.hint">Scroll sideways for every step.</p><div class="path__nav"><button type="button" data-step="-1" aria-label="Previous steps"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button type="button" data-step="1" aria-label="Next steps"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div></div>
       <ul class="path" role="list" tabindex="0" aria-label="Steps of the migration">
         <li class="reveal" style="--tint: var(--c-gold)"><h3 data-i18n="m1.h">Map the business first</h3><p data-i18n="m1">I split the monolith by business area, using DDD bounded contexts. Each area became a candidate service.</p></li>
         <li class="reveal" style="--tint: var(--c-cyan)"><h3 data-i18n="m2.h">Auth comes out first</h3><p data-i18n="m2">Every service needs sessions and permissions, so they moved into one shared .NET library before anything else.</p></li>
@@ -227,8 +227,9 @@
 </main>
 
 <footer class="foot container" aria-labelledby="foot-h">
-  <h2 id="foot-h" class="foot__line" data-i18n="foot.h">Tell me what you are building.</h2>
-  <p class="lead" data-i18n="foot.p">I reply with how I would approach it. Based in Amman, open to the Gulf and remote.</p>
+  <h2 id="foot-h" class="foot__line" data-i18n="foot.h">Tell me what you’re building.</h2>
+  <p class="lead foot__p" data-i18n="foot.p">I want to build applications that really help the people using them, and help the teams behind them grow. When I see a simpler or better way, I’ll share it.</p>
+  <p class="lead foot__p" data-i18n="foot.p2">I’m based in Amman and open to work worldwide, on site in the Gulf or remote. Send me what you’re working on and I’ll reply with how I’d approach it.</p>
   <ul class="foot__links" role="list">
     <li><a href="mailto:Khaled.Abulawi@hotmail.com">Khaled.Abulawi@hotmail.com</a></li>
     <li><a href="https://www.linkedin.com/in/khaled-abulawi-a2119315b/" target="_blank" rel="noopener" data-i18n="linkedin">LinkedIn</a></li>
