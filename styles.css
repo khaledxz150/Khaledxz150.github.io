@@ -15,7 +15,7 @@
 :root {
   --font-arabic: "IBM Plex Sans Arabic", "IBM Plex Sans", ui-sans-serif, sans-serif;
   --bar-h: 64px;
-  --c-gold: oklch(82% 0.14 85); --c-cyan: oklch(80% 0.11 215); --c-green: oklch(80% 0.17 140); --c-teal: oklch(76% 0.11 170); --c-orange: oklch(75% 0.16 52); --c-violet: oklch(74% 0.13 295);
+  --c-gold: oklch(83% 0.11 80); --c-cyan: oklch(80% 0.085 235); --c-green: oklch(81% 0.085 165); --c-teal: oklch(80% 0.08 198); --c-orange: oklch(80% 0.085 45); --c-violet: oklch(79% 0.085 285);
   --color-signal: var(--c-gold);
   --shadow-deep: 0 24px 48px -24px oklch(15% 0.08 258 / 0.8); --shadow-lift: 0 -24px 48px -32px oklch(12% 0.08 258 / 0.9);
 }
@@ -172,7 +172,7 @@ a:hover { text-decoration-thickness: 2px; }
 .built h2 { margin-bottom: var(--space-xl); }
 /* what I've done: people on one side, systems as a tight grid of tiles on the other */
 .done { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-lg); align-items: start; }
-.done__label { font-family: var(--font-outlier); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted); margin-bottom: var(--space-md); }
+.done__label { font-size: var(--text-xl); margin-bottom: var(--space-md); }
 .done__lead { padding: var(--space-lg); background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule-2); }
 .done__lead ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
 .done__lead li { padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule-2); display: flex; flex-direction: column; gap: var(--space-2xs); }
@@ -242,6 +242,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* arrows that point "out" follow the reading direction */
 :dir(rtl) .proj__visit [aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
 
+/* palette: one family. Every accent shares the same lightness and a soft chroma, so no colour shouts over another; amber is the one warm signal, peach its quiet partner, the rest sit in the blues and greens of the blueprint */
 /* light appearance: the same blueprint printed on paper, for people who browse in light mode */
 :root { color-scheme: dark; }
 @media (prefers-color-scheme: light) {
@@ -252,7 +253,7 @@ a:hover { text-decoration-thickness: 2px; }
     --color-rule: oklch(30% 0.09 258 / 0.8); --color-rule-2: oklch(30% 0.09 258 / 0.22);
     --color-grid: oklch(35% 0.1 256 / 0.07); --color-grid-2: oklch(35% 0.1 256 / 0.16);
     --color-accent: oklch(30% 0.1 257); --color-accent-ink: oklch(98% 0.008 240); --color-focus: oklch(30% 0.1 257);
-    --c-gold: oklch(45% 0.1 72); --c-cyan: oklch(44% 0.11 232); --c-green: oklch(44% 0.12 145); --c-teal: oklch(44% 0.085 178); --c-orange: oklch(48% 0.15 42); --c-violet: oklch(45% 0.16 295);
+    --c-gold: oklch(47% 0.1 75); --c-cyan: oklch(45% 0.09 240); --c-green: oklch(45% 0.08 165); --c-teal: oklch(45% 0.075 200); --c-orange: oklch(47% 0.1 42); --c-violet: oklch(45% 0.1 285);
     --shadow-deep: 0 24px 48px -24px oklch(30% 0.08 258 / 0.25); --shadow-lift: 0 -24px 48px -32px oklch(30% 0.08 258 / 0.3);
   }
 }
@@ -271,5 +272,5 @@ a:hover { text-decoration-thickness: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { .proj::after, .teaser__grid li::after, .done__tiles li::after, .kit__group::after { transition: none; } }
 .done h4, .done p, .done__label { margin-block-start: 0; }
-.done h4 { margin-block-end: 0; }
+.done h4 { margin-block-end: 0; font-weight: 600; }
 .done__build { padding-top: var(--space-lg); }
