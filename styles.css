@@ -73,20 +73,11 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* how I work */
-.how { padding-block: var(--section-gap-l); display: grid; grid-template-columns: minmax(0, 1fr); column-gap: var(--space-xl); row-gap: var(--space-xl); }
-.how h2 { grid-column: 1 / -1; }
-.how__list { list-style: none; margin: 0; padding: 0; }
-.how__list li { padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule-2); display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-xl); }
-.how__list li:first-child { border-top: var(--rule-heavy) solid var(--color-rule); }
-.how__list h3 { font-size: var(--text-lg); }
-.how__list p { color: var(--color-ink-2); }
 .quote { margin: 0; align-self: start; position: relative; padding: var(--space-xl); border: var(--rule-hair) solid var(--color-rule); }
 .quote::after { content: ""; position: absolute; inset: 5px; border: var(--rule-hair) solid var(--color-rule-2); pointer-events: none; }
 .quote blockquote { margin: 0; }
 .quote blockquote p { font-size: var(--text-lead); line-height: 1.45; }
 .quote figcaption { margin-top: var(--space-lg); color: var(--color-muted); font-size: var(--text-sm); }
-@media (max-width: 60rem) { .how { grid-template-columns: minmax(0, 1fr); } .how__list li { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); } }
-
 /* experience schedule */
 .exp { background: var(--color-paper-3); padding-block: var(--section-gap-s); }
 .exp h2 { margin-bottom: var(--space-xl); }
@@ -142,6 +133,8 @@ a:hover { text-decoration-thickness: 2px; }
 .proj__text > p { color: var(--color-ink-2); font-size: var(--text-lead); max-width: 45ch; }
 .meta { margin: var(--space-sm) 0 0; display: grid; gap: var(--space-sm); }
 .meta div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--space-md); padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule-2); }
+.meta dd a { color: var(--tint); text-decoration: underline; text-underline-offset: 3px; }
+.proj__visit { margin-top: var(--space-sm); }
 .meta dt { color: var(--color-muted); font-size: var(--text-sm); }
 .meta dd { margin: 0; font-size: var(--text-sm); }
 .meta dd a { font-weight: 500; }
@@ -154,20 +147,12 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* the case figure takes the signal colour */
 .elev .big { color: var(--color-signal); }
-.how__list li:first-child { border-top-color: var(--c-cyan); }
 .quote { border-color: var(--c-orange); }
 
 /* one reveal, driven by scroll, visible at rest where unsupported */
 @supports (animation-timeline: view()) { .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; } }
 @keyframes rise { from { opacity: 0.2; transform: translateY(32px); } }
 @media (prefers-reduced-motion: reduce) { .progress, .proj, .reveal { animation: none !important; } }
-
-/* how I work and the migration steps: one rule per row, heading left, sentence right, tint line on top; full sentences need the air */
-.how__list li, .how__list li:first-child { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-xl); padding-block: var(--space-2xl) var(--space-3xl); border-top: 3px solid var(--tint); }
-.how__list h3 { color: var(--tint); font-size: var(--text-title); }
-.how__list li p { font-size: var(--text-lg); line-height: 1.6; max-width: 46ch; color: var(--color-ink); }
-.how .quote { max-width: 60rem; }
-@media (max-width: 60rem) { .how__list li, .how__list li:first-child { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); padding-block: var(--space-lg) var(--space-xl); } }
 
 /* home: the link through to the tech page */
 .teaser { padding-block: var(--section-gap-s); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: center; }
@@ -211,3 +196,23 @@ a:hover { text-decoration-thickness: 2px; }
 .voice { padding-block: var(--section-gap-l); }
 .voice .quote { max-width: none; padding: var(--space-3xl) var(--space-2xl); }
 .voice .quote blockquote p { font-family: var(--font-display); font-weight: 600; font-size: var(--text-2xl); line-height: 1.3; max-width: 46ch; }
+
+/* how I work: the title stays pinned on one side while tinted cards scroll past on the other */
+.how { padding-block: var(--section-gap-l); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: start; }
+.how__head { position: sticky; top: calc(var(--bar-h) + var(--space-2xl)); display: flex; flex-direction: column; gap: var(--space-md); }
+.how__head p { color: var(--color-ink-2); max-width: 45ch; }
+.how__cards { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3xl); }
+.how__cards li { padding: var(--space-2xl) var(--space-xl); background: color-mix(in oklab, var(--tint) 14%, var(--color-paper)); border: var(--rule-hair) solid color-mix(in oklab, var(--tint) 55%, transparent); display: flex; flex-direction: column; gap: var(--space-md); }
+.how__cards h3 { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.15; display: flex; align-items: center; gap: var(--space-sm); }
+.how__cards h3::before { content: ""; flex: none; width: 14px; height: 14px; background: var(--tint); }
+.how__cards p { font-size: var(--text-lg); line-height: 1.6; color: var(--color-ink); max-width: 46ch; }
+@media (max-width: 60rem) { .how { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } .how__head { position: static; } .how__cards { gap: var(--space-lg); } .how__cards li { padding: var(--space-lg); } }
+
+/* how I did it: a path, one dot per move, joined by a line down the side */
+.path { list-style: none; margin: 0; padding: 0; position: relative; max-width: 52rem; }
+.path::before { content: ""; position: absolute; inset-block: var(--space-sm) var(--space-2xl); inset-inline-start: 9px; width: 2px; background: var(--color-rule); }
+.path li { position: relative; padding-inline-start: var(--space-3xl); padding-block-end: var(--space-4xl); display: flex; flex-direction: column; gap: var(--space-sm); }
+.path li::before { content: ""; position: absolute; inset-inline-start: 0; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--color-paper-2); border: 4px solid var(--tint); }
+.path h3 { color: var(--tint); font-size: var(--text-title); }
+.path p { font-size: var(--text-lg); line-height: 1.6; max-width: 52ch; }
+@media (max-width: 48rem) { .path li { padding-inline-start: var(--space-xl); padding-block-end: var(--space-xl); } }

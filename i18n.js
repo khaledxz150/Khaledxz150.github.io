@@ -111,6 +111,8 @@
     "m6": "Docker لكل خدمة، و‎.NET Aspire‎ لتشغيل كل شيء محلياً، وخط CI/CD لكل خدمة، وGrafana وPrometheus وLoki للمراقبة.",
     "case.3": "حجم الكود بعد إعادة الهيكلة، وكل خدمة تُنشر وحدها.",
     "how.h": "طريقتي في العمل",
+    "visit": "زيارة",
+    "how.p": "ست عادات أحملها معي إلى كل فريق وكل عميل.",
     "how.1h": "أسأل عن الهدف أولاً",
     "how.1": "قبل أن أكتب أي كود، أريد أن أفهم الهدف من ناحية العمل. غالباً يوجد طريق أبسط، وأقوله بصراحة.",
     "how.2h": "لن تحتاج أن تلاحقني",
@@ -133,11 +135,11 @@
   };
   var EN = {};
   var nodes = document.querySelectorAll("[data-i18n]");
-  nodes.forEach(function (n) { EN[n.getAttribute("data-i18n")] = n.textContent; });
+  nodes.forEach(function (n) { EN[n.getAttribute("data-i18n")] = n.innerHTML; });
   var btn = document.getElementById("lang");
   function set(lang) {
     var dict = lang === "ar" ? AR : EN;
-    nodes.forEach(function (n) { var k = n.getAttribute("data-i18n"); if (dict[k]) n.textContent = dict[k]; });
+    nodes.forEach(function (n) { var k = n.getAttribute("data-i18n"); if (!dict[k]) return; if (lang === "ar") n.textContent = dict[k]; else n.innerHTML = dict[k]; });
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     
